@@ -1,0 +1,10 @@
+{
+  "identity": {
+    "domain": "izone_ac",
+    "title": "iZone AC Integration",
+    "prefix": "IZoneAC",
+    "owner": "tomitan100",
+    "repository": "home-assistant-izone_ac",
+    "author": "tomitan100"
+  }
+}
